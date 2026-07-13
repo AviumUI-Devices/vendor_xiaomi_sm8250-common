@@ -199,13 +199,8 @@ PRODUCT_PACKAGES += \
     libOmxVideoDSMode \
     libOmxVpp \
     libOmxWmaDec \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
     libadm \
     libadpcmdec \
-    libaudcal \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
     libcapiv2svacnn \
